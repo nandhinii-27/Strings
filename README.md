@@ -8,6 +8,7 @@ A collection of LeetCode questions
 | ------- |
 | [0392-is-subsequence](https://github.com/nandhinii-27/Strings/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/nandhinii-27/Strings/tree/master/0520-detect-capital) |
+| [0771-jewels-and-stones](https://github.com/nandhinii-27/Strings/tree/master/0771-jewels-and-stones) |
 | [1078-occurrences-after-bigram](https://github.com/nandhinii-27/Strings/tree/master/1078-occurrences-after-bigram) |
 | [1446-consecutive-characters](https://github.com/nandhinii-27/Strings/tree/master/1446-consecutive-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/nandhinii-27/Strings/tree/master/1844-replace-all-digits-with-characters) |
@@ -20,4 +21,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/nandhinii-27/Strings/tree/master/0392-is-subsequence) |
+## Hash Table
+|  |
+| ------- |
+| [0771-jewels-and-stones](https://github.com/nandhinii-27/Strings/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->
