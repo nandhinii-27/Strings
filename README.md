@@ -6,6 +6,7 @@ A collection of LeetCode questions
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/nandhinii-27/Strings/tree/master/0014-longest-common-prefix) |
 | [0392-is-subsequence](https://github.com/nandhinii-27/Strings/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/nandhinii-27/Strings/tree/master/0520-detect-capital) |
 | [0771-jewels-and-stones](https://github.com/nandhinii-27/Strings/tree/master/0771-jewels-and-stones) |
@@ -31,4 +32,12 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/nandhinii-27/Strings/tree/master/1189-maximum-number-of-balloons) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/nandhinii-27/Strings/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/nandhinii-27/Strings/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
