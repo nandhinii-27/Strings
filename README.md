@@ -12,6 +12,7 @@ A collection of LeetCode questions
 | [0771-jewels-and-stones](https://github.com/nandhinii-27/Strings/tree/master/0771-jewels-and-stones) |
 | [1078-occurrences-after-bigram](https://github.com/nandhinii-27/Strings/tree/master/1078-occurrences-after-bigram) |
 | [1189-maximum-number-of-balloons](https://github.com/nandhinii-27/Strings/tree/master/1189-maximum-number-of-balloons) |
+| [1370-increasing-decreasing-string](https://github.com/nandhinii-27/Strings/tree/master/1370-increasing-decreasing-string) |
 | [1446-consecutive-characters](https://github.com/nandhinii-27/Strings/tree/master/1446-consecutive-characters) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/nandhinii-27/Strings/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/nandhinii-27/Strings/tree/master/1844-replace-all-digits-with-characters) |
@@ -33,10 +34,12 @@ A collection of LeetCode questions
 | ------- |
 | [0771-jewels-and-stones](https://github.com/nandhinii-27/Strings/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/nandhinii-27/Strings/tree/master/1189-maximum-number-of-balloons) |
+| [1370-increasing-decreasing-string](https://github.com/nandhinii-27/Strings/tree/master/1370-increasing-decreasing-string) |
 ## Counting
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/nandhinii-27/Strings/tree/master/1189-maximum-number-of-balloons) |
+| [1370-increasing-decreasing-string](https://github.com/nandhinii-27/Strings/tree/master/1370-increasing-decreasing-string) |
 ## Array
 |  |
 | ------- |
