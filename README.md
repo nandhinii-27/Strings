@@ -15,6 +15,7 @@ A collection of LeetCode questions
 | [1370-increasing-decreasing-string](https://github.com/nandhinii-27/Strings/tree/master/1370-increasing-decreasing-string) |
 | [1446-consecutive-characters](https://github.com/nandhinii-27/Strings/tree/master/1446-consecutive-characters) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/nandhinii-27/Strings/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nandhinii-27/Strings/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/nandhinii-27/Strings/tree/master/1844-replace-all-digits-with-characters) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/nandhinii-27/Strings/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/nandhinii-27/Strings/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions
 | [0771-jewels-and-stones](https://github.com/nandhinii-27/Strings/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/nandhinii-27/Strings/tree/master/1189-maximum-number-of-balloons) |
 | [1370-increasing-decreasing-string](https://github.com/nandhinii-27/Strings/tree/master/1370-increasing-decreasing-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nandhinii-27/Strings/tree/master/1796-second-largest-digit-in-a-string) |
 ## Counting
 |  |
 | ------- |
