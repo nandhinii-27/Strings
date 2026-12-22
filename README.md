@@ -20,6 +20,7 @@ A collection of LeetCode questions
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/nandhinii-27/Strings/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/nandhinii-27/Strings/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2937-make-three-strings-equal](https://github.com/nandhinii-27/Strings/tree/master/2937-make-three-strings-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nandhinii-27/Strings/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -37,11 +38,13 @@ A collection of LeetCode questions
 | [1189-maximum-number-of-balloons](https://github.com/nandhinii-27/Strings/tree/master/1189-maximum-number-of-balloons) |
 | [1370-increasing-decreasing-string](https://github.com/nandhinii-27/Strings/tree/master/1370-increasing-decreasing-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/nandhinii-27/Strings/tree/master/1796-second-largest-digit-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nandhinii-27/Strings/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/nandhinii-27/Strings/tree/master/1189-maximum-number-of-balloons) |
 | [1370-increasing-decreasing-string](https://github.com/nandhinii-27/Strings/tree/master/1370-increasing-decreasing-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nandhinii-27/Strings/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -56,4 +59,12 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/nandhinii-27/Strings/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nandhinii-27/Strings/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nandhinii-27/Strings/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
