@@ -19,6 +19,7 @@ A collection of LeetCode questions
 | [1844-replace-all-digits-with-characters](https://github.com/nandhinii-27/Strings/tree/master/1844-replace-all-digits-with-characters) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/nandhinii-27/Strings/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/nandhinii-27/Strings/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2785-sort-vowels-in-a-string](https://github.com/nandhinii-27/Strings/tree/master/2785-sort-vowels-in-a-string) |
 | [2937-make-three-strings-equal](https://github.com/nandhinii-27/Strings/tree/master/2937-make-three-strings-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nandhinii-27/Strings/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
@@ -66,5 +67,6 @@ A collection of LeetCode questions
 ## Sorting
 |  |
 | ------- |
+| [2785-sort-vowels-in-a-string](https://github.com/nandhinii-27/Strings/tree/master/2785-sort-vowels-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nandhinii-27/Strings/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
